@@ -1,0 +1,11 @@
+file,truth,prediction,status
+1.png,P4kq,P4Kq,LAZY_OK
+2.png,2zz9,2zz9,OK
+3.png,MPQp,MPQp,OK
+4.png,q33K,q33K,OK
+5.png,HopK,HopK,OK
+6.png,CcHD,CcHD,OK
+7.png,xJSg,xSg,FAIL
+8.png,HOFA,HOFA,OK
+9.png,d3Mf,dBMf,FAIL
+10.png,uJuJ,utsy,FAIL
